@@ -1,0 +1,39 @@
+# ---- Gradle / Kotlin build output & caches ----
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# ---- Machine-specific config (SDK path, API_BASE_URL, GOOGLE_WEB_CLIENT_ID) ----
+local.properties
+
+# ---- Signing keys: never commit ----
+*.jks
+*.keystore
+keystore.properties
+
+# ---- Android Studio: keep shared project settings, drop per-user state ----
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/deviceManager.xml
+.idea/androidTestResultsUserPreferences.xml
+.idea/appInsightsSettings.xml
+.idea/studiobot.xml
+.idea/other.xml
+*.xml~
+
+# ---- OS ----
+.DS_Store

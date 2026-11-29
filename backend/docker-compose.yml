@@ -1,0 +1,24 @@
+name: studmate
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: studmate-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: studmate
+      POSTGRES_PASSWORD: studmate_dev_pw
+      POSTGRES_DB: studmate
+    ports:
+      - "5435:5432"
+    volumes:
+      - studmate-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U studmate -d studmate"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  studmate-pgdata:
+    name: studmate-pgdata

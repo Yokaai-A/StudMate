@@ -1,0 +1,24 @@
+# ---- Dependencies & build output ----
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+src/generated/
+
+# ---- Secrets: keep only the template ----
+.env
+.env.*
+!.env.example
+
+# ---- Runtime files (user uploads, logs) ----
+uploads/
+private-uploads/
+logs/
+*.log
+npm-debug.log*
+
+# ---- OS / editor ----
+.DS_Store
+.vscode/
+.idea/

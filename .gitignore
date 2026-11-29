@@ -1,15 +1,20 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+# ---- OS / editor ----
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+Thumbs.db
+desktop.ini
+*.log
+*.swp
+*~
+.vscode/
+/.idea/
+.gradle/
+.kotlin/
+build/
+
+# ---- AI coding tools (local config, not part of the app) ----
+.claude/
+.agents/
+.codemaker/
+skills-lock.json
+
+# Each app keeps its own rules: mobile/.gitignore, backend/.gitignore
