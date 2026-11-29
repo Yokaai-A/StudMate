@@ -14,7 +14,7 @@ StudMate/
 └── README.md
 ```
 
-## Menjalankan (pengembangan)
+## Cara menjalankan
 
 1. **Database**: `cd backend && docker compose up -d`. Perintah ini menjalankan Postgres 16 di port 5435
    (container `studmate-postgres`, volume `studmate-pgdata`).
